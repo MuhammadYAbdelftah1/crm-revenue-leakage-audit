@@ -1,0 +1,101 @@
+deal_id,deal_name,owner,stage,amount,currency,created_date,last_activity_date,next_step,next_step_date,close_date,probability
+D-001,Assumed account 001,Omar,Discovery,40000,USD,2026-11-18,2026-12-16,,,2027-01-11,25
+D-002,Assumed account 002,Lina,Proposal,7500,USD,2026-10-15,2026-12-18,,,2027-02-10,50
+D-003,Assumed account 003,Karim,Negotiation,40000,USD,2026-11-20,2026-12-10,,,2027-01-28,75
+D-004,Assumed account 004,Nour,Qualification,18000,USD,2026-11-24,2026-12-09,,,2026-12-27,10
+D-005,Assumed account 005,Sara,Discovery,7500,USD,2026-12-09,2026-12-10,,,2027-01-08,25
+D-006,Assumed account 006,Omar,Proposal,4000,USD,2026-08-09,2026-12-17,,,2027-01-29,50
+D-007,Assumed account 007,Lina,Negotiation,40000,USD,2026-10-27,2026-12-17,,,2027-02-07,75
+D-008,Assumed account 008,Karim,Qualification,18000,USD,2026-08-31,2026-12-10,,,2027-01-31,10
+D-009,Assumed account 009,Nour,Discovery,60000,USD,2026-10-06,2026-12-05,,,2027-02-14,25
+D-010,Assumed account 010,Sara,Proposal,18000,USD,2026-11-06,2026-12-15,,,2027-01-15,50
+D-011,Assumed account 011,Omar,Negotiation,7500,USD,2026-10-06,2026-12-09,,,2027-02-11,75
+D-012,Assumed account 012,Lina,Qualification,4000,USD,2026-09-21,2026-11-09,,,2027-01-18,10
+D-013,Assumed account 013,Karim,Discovery,60000,USD,2026-11-22,2026-12-15,,,2027-01-16,25
+D-014,Assumed account 014,Nour,Proposal,40000,USD,2026-10-10,2026-12-05,,,2027-01-23,50
+D-015,Assumed account 015,Sara,Negotiation,18000,USD,2026-08-01,2026-12-12,,,2026-12-30,75
+D-016,Assumed account 016,Omar,Qualification,25000,USD,2026-10-02,2026-12-17,,,2027-01-17,10
+D-017,Assumed account 017,Lina,Discovery,4000,USD,2026-10-28,2026-12-10,,,2026-12-27,25
+D-018,Assumed account 018,Karim,Proposal,4000,USD,2026-10-19,2026-11-23,,,2027-01-08,50
+D-019,Assumed account 019,Nour,Negotiation,12000,USD,2026-11-21,2026-12-09,,,2027-01-23,75
+D-020,Assumed account 020,Sara,Qualification,12000,USD,2026-09-14,2026-12-13,,,2027-01-16,10
+D-021,Assumed account 021,Omar,Discovery,12000,USD,2026-10-24,2026-12-07,,,2027-02-07,25
+D-022,Assumed account 022,Lina,Proposal,40000,USD,2026-11-28,2026-12-18,,,2027-01-04,50
+D-023,Assumed account 023,Karim,Negotiation,7500,USD,2026-08-02,2026-12-11,,,2027-01-23,75
+D-024,Assumed account 024,Nour,Qualification,40000,USD,2026-09-10,2026-12-12,,,2027-02-07,10
+D-025,Assumed account 025,Sara,Discovery,12000,USD,2026-10-21,2026-11-05,,,2027-02-16,25
+D-026,Assumed account 026,Omar,Proposal,60000,USD,2026-12-02,2026-12-11,,,2026-12-27,50
+D-027,Assumed account 027,Lina,Negotiation,12000,USD,2026-09-27,2026-12-15,,,2026-12-29,75
+D-028,Assumed account 028,Karim,Qualification,40000,USD,2026-10-23,2026-11-19,,,2027-01-14,10
+D-029,Assumed account 029,Nour,Discovery,18000,USD,2026-10-23,2026-12-14,,,2027-01-19,25
+D-030,Assumed account 030,Sara,Proposal,12000,USD,2026-08-21,2026-12-13,,,2027-01-02,50
+D-031,Assumed account 031,Omar,Negotiation,25000,USD,2026-10-14,2026-11-16,Confirm budget owner,2026-12-28,2027-01-21,75
+D-032,Assumed account 032,Lina,Qualification,7500,USD,2026-09-05,2026-12-17,Book technical call,2026-12-27,2027-01-25,10
+D-033,Assumed account 033,Karim,Discovery,60000,USD,2026-11-23,2026-12-12,Send proposal v2,2026-12-21,2027-02-03,25
+D-034,Assumed account 034,Nour,Proposal,18000,USD,2026-11-06,2026-12-13,Intro call with ops lead,2026-12-20,2027-01-18,50
+D-035,Assumed account 035,Sara,Negotiation,18000,USD,2026-09-10,2026-12-11,Intro call with ops lead,2026-12-23,2027-01-29,75
+D-036,Assumed account 036,Omar,Qualification,40000,USD,2026-12-14,2026-12-14,Send proposal v2,2026-12-27,2027-02-11,10
+D-037,Assumed account 037,Lina,Discovery,12000,USD,2026-10-09,2026-12-10,Send proposal v2,2026-12-23,2027-01-21,25
+D-038,Assumed account 038,Karim,Proposal,4000,USD,2026-11-06,2026-12-05,Pricing review meeting,2026-12-23,2027-01-26,50
+D-039,Assumed account 039,Nour,Negotiation,4000,USD,2026-11-01,2026-12-07,Pricing review meeting,2026-12-23,2027-02-16,75
+D-040,Assumed account 040,Sara,Qualification,7500,USD,2026-08-09,2026-12-11,Book technical call,2026-12-24,2027-02-11,10
+D-041,Assumed account 041,Omar,Discovery,60000,USD,2026-11-05,2026-12-11,Intro call with ops lead,2026-12-19,2027-02-01,25
+D-042,Assumed account 042,Lina,Proposal,4000,USD,2026-09-25,2026-12-17,Send proposal v2,2026-12-24,2027-02-16,50
+D-043,Assumed account 043,Karim,Negotiation,4000,USD,2026-09-29,2026-11-04,Book technical call,2026-12-28,2026-12-30,75
+D-044,Assumed account 044,Nour,Qualification,60000,USD,2026-11-25,2026-12-17,Send proposal v2,2026-12-27,2027-02-12,10
+D-045,Assumed account 045,Sara,Discovery,40000,USD,2026-11-14,2026-12-07,Share contract draft,2026-12-27,2027-01-04,25
+D-046,Assumed account 046,Omar,Proposal,60000,USD,2026-10-10,2026-12-09,Intro call with ops lead,2026-12-25,2027-01-07,50
+D-047,Assumed account 047,Lina,Negotiation,7500,USD,2026-07-31,2026-11-06,Pricing review meeting,2026-12-23,2027-01-19,75
+D-048,Assumed account 048,Karim,Qualification,25000,USD,2026-09-12,2026-12-12,Share contract draft,2026-12-20,2027-01-09,10
+D-049,Assumed account 049,Nour,Discovery,12000,USD,2026-10-20,2026-11-12,Send proposal v2,2026-12-28,2027-01-29,25
+D-050,Assumed account 050,Sara,Proposal,7500,USD,2026-10-19,2026-12-11,Send proposal v2,2026-12-20,2027-02-08,50
+D-051,Assumed account 051,Omar,Negotiation,4000,USD,2026-12-01,2026-12-09,Send proposal v2,2026-12-24,2026-12-29,75
+D-052,Assumed account 052,Lina,Qualification,12000,USD,2026-08-07,2026-12-18,Pricing review meeting,2026-12-26,2027-01-07,10
+D-053,Assumed account 053,Karim,Discovery,40000,USD,2026-07-31,2026-12-14,Intro call with ops lead,2026-12-28,2027-01-24,25
+D-054,Assumed account 054,Nour,Proposal,60000,USD,2026-10-15,2026-12-15,Share contract draft,2026-12-22,2026-12-31,50
+D-055,Assumed account 055,Sara,Negotiation,18000,USD,2026-11-22,2026-12-05,Confirm budget owner,2026-12-25,2027-01-20,75
+D-056,Assumed account 056,Omar,Qualification,40000,USD,2026-08-19,2026-12-16,Pricing review meeting,2026-12-20,2026-12-28,10
+D-057,Assumed account 057,Lina,Discovery,60000,USD,2026-09-04,2026-12-10,Send proposal v2,2026-12-22,2027-01-06,25
+D-058,Assumed account 058,Karim,Proposal,18000,USD,2026-10-29,2026-12-16,Book technical call,2026-12-25,2027-01-05,50
+D-059,Assumed account 059,Nour,Negotiation,7500,USD,2026-10-06,2026-11-17,Send proposal v2,2026-12-26,2027-02-14,75
+D-060,Assumed account 060,Sara,Qualification,40000,USD,2026-11-21,2026-11-21,Intro call with ops lead,2026-12-19,2026-12-30,10
+D-061,Assumed account 061,Omar,Discovery,18000,USD,2026-10-17,2026-12-12,Share contract draft,2026-12-26,2027-01-07,25
+D-062,Assumed account 062,Lina,Proposal,7500,USD,2026-09-05,2026-11-25,Share contract draft,2026-12-19,2027-01-18,50
+D-063,Assumed account 063,Karim,Negotiation,12000,USD,2026-10-10,2026-12-16,Share contract draft,2026-12-27,2027-02-05,75
+D-064,Assumed account 064,Nour,Qualification,7500,USD,2026-08-14,2026-12-15,Confirm budget owner,2026-12-22,2026-12-28,10
+D-065,Assumed account 065,Sara,Discovery,40000,USD,2026-07-31,2026-12-05,Confirm budget owner,2026-12-19,2026-12-28,25
+D-066,Assumed account 066,Omar,Proposal,60000,USD,2026-08-16,2026-12-14,Intro call with ops lead,2026-12-21,2026-12-28,50
+D-067,Assumed account 067,Lina,Negotiation,60000,USD,2026-08-08,2026-12-16,Book technical call,2026-12-20,2027-02-01,75
+D-068,Assumed account 068,Karim,Qualification,60000,USD,2026-11-29,2026-12-13,Book technical call,2026-12-25,2027-01-01,10
+D-069,Assumed account 069,Nour,Discovery,25000,USD,2026-10-14,2026-12-13,Send proposal v2,2026-12-28,2026-12-30,25
+D-070,Assumed account 070,Sara,Proposal,25000,USD,2026-08-31,2026-12-01,Intro call with ops lead,2026-12-27,2027-01-14,50
+D-071,Assumed account 071,Omar,Negotiation,40000,USD,2026-10-11,2026-12-05,Pricing review meeting,2026-12-24,2027-01-09,75
+D-072,Assumed account 072,Lina,Qualification,7500,USD,2026-10-10,2026-11-09,Pricing review meeting,2026-12-23,2027-01-23,10
+D-073,Assumed account 073,Karim,Discovery,4000,USD,2026-09-27,2026-12-12,Share contract draft,2026-12-28,2027-01-30,25
+D-074,Assumed account 074,Nour,Proposal,25000,USD,2026-11-21,2026-12-08,Book technical call,2026-12-27,2027-01-10,50
+D-075,Assumed account 075,Sara,Negotiation,4000,USD,2026-11-13,2026-12-15,Book technical call,2026-12-24,2027-01-12,75
+D-076,Assumed account 076,Omar,Qualification,60000,USD,2026-11-06,2026-12-15,Intro call with ops lead,2026-12-23,2027-02-02,10
+D-077,Assumed account 077,Lina,Discovery,40000,USD,2026-08-03,2026-12-17,Intro call with ops lead,2026-12-23,2027-02-05,25
+D-078,Assumed account 078,Karim,Proposal,12000,USD,2026-11-20,2026-12-18,Send proposal v2,2026-12-20,2027-02-10,50
+D-079,Assumed account 079,Nour,Negotiation,12000,USD,2026-11-07,2026-12-09,Intro call with ops lead,2026-12-22,2027-02-08,75
+D-080,Assumed account 080,Sara,Qualification,40000,USD,2026-09-20,2026-12-17,Pricing review meeting,2026-12-23,2027-01-26,10
+D-081,Assumed account 081,Omar,Discovery,60000,USD,2026-08-13,2026-12-03,Send proposal v2,2026-12-20,2027-02-03,25
+D-082,Assumed account 082,Lina,Proposal,4000,USD,2026-08-30,2026-12-15,Send proposal v2,2026-12-24,2027-02-12,50
+D-083,Assumed account 083,Karim,Negotiation,12000,USD,2026-11-13,2026-12-16,Book technical call,2026-12-26,2027-01-29,75
+D-084,Assumed account 084,Nour,Qualification,4000,USD,2026-08-29,2026-12-13,Send proposal v2,2026-12-20,2027-02-07,10
+D-085,Assumed account 085,Sara,Discovery,4000,USD,2026-11-08,2026-12-11,Confirm budget owner,2026-12-28,2027-01-29,25
+D-086,Assumed account 086,Omar,Proposal,7500,USD,2026-11-09,2026-12-05,Send proposal v2,2026-12-23,2027-01-17,50
+D-087,Assumed account 087,Lina,Negotiation,7500,USD,2026-12-06,2026-12-11,Pricing review meeting,2026-12-22,2027-02-05,75
+D-088,Assumed account 088,Karim,Qualification,60000,USD,2026-11-20,2026-12-14,Intro call with ops lead,2026-12-25,2027-02-02,10
+D-089,Assumed account 089,Nour,Discovery,60000,USD,2026-11-07,2026-12-17,Book technical call,2026-12-21,2027-01-20,25
+D-090,Assumed account 090,Sara,Proposal,40000,USD,2026-12-10,2026-12-10,Confirm budget owner,2026-12-25,2027-02-14,50
+D-091,Assumed account 091,Omar,Negotiation,7500,USD,2026-10-14,2026-12-07,Pricing review meeting,2026-12-20,2027-01-18,75
+D-092,Assumed account 092,Lina,Qualification,7500,USD,2026-12-07,2026-12-18,Book technical call,2026-12-26,2027-01-16,10
+D-093,Assumed account 093,Karim,Discovery,7500,USD,2026-09-29,2026-12-10,Send proposal v2,2026-12-22,2027-01-19,25
+D-094,Assumed account 094,Nour,Proposal,60000,USD,2026-09-23,2026-12-07,Send proposal v2,2026-12-23,2027-01-16,50
+D-095,Assumed account 095,Sara,Negotiation,40000,USD,2026-08-08,2026-12-18,Intro call with ops lead,2026-12-24,2026-12-26,75
+D-096,Assumed account 096,Omar,Qualification,7500,USD,2026-11-17,2026-11-17,Intro call with ops lead,2026-12-23,2026-12-27,10
+D-097,Assumed account 097,Lina,Discovery,18000,USD,2026-11-19,2026-11-29,Confirm budget owner,2026-12-24,2027-01-21,25
+D-098,Assumed account 098,Karim,Proposal,18000,USD,2026-08-08,2026-12-14,Intro call with ops lead,2026-12-22,2027-01-10,50
+D-099,Assumed account 099,Nour,Negotiation,18000,USD,2026-12-05,2026-12-16,Send proposal v2,2026-12-27,2027-02-14,75
+D-100,Assumed account 100,Sara,Qualification,40000,USD,2026-08-01,2026-12-15,Pricing review meeting,2026-12-22,2027-01-17,10
