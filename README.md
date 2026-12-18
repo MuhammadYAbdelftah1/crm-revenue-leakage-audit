@@ -67,6 +67,40 @@ These are other teams' numbers, cited so you can check them. Your audit replaces
 | [sample/deals_sample.csv](sample/deals_sample.csv) | 100 assumed deals, 30 with no next step |
 | [run_audit.py](run_audit.py) | Runs all three queries on the sample with SQLite |
 | [templates/report-rag.md](templates/report-rag.md) | One-page red/amber/green report |
+| [templates/decision-card.md](templates/decision-card.md) | One-page decision card and decision log |
+
+
+## Frameworks in 3 points
+1. Qualify before you forecast: [MEDDPICC](https://meddicc.com/meddpicc/) checks metrics, economic buyer, decision process and pain. A deal with no next step usually fails decision process first.
+2. Map before you fix: [Opportunity Solution Tree](https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/) connects outcome, customer opportunities in their words, several solutions, and assumption tests. No CRM rule jumps the queue without a test.
+3. Rank with numbers: [RICE](https://www.tempo.io/guides/rice-score-prioritization-framework-product-management) scores Reach, Impact, Confidence, Effort for which leak to fix first. Confidence comes from audit evidence, not opinion.
+
+## Hidden gems
+- Count silence too: a deal that stops replying may have left, not paused. Pair stale counts with lost-reason and repeat contact.
+- The biggest deal is rarely the biggest leak. Volume times value times silence beats one loud account.
+- Seller workaround notes are process specs in disguise. Mine internal notes and side spreadsheets weekly.
+- A next step in the customer dialect often carries the real commitment. Keep the verbatim line, translate second.
+
+## Secret sauces
+- One red deal, one owner, one date. An audit without a name is a report.
+- Kill rule: if no-next-step rate does not fall in 14 days, reopen the tree. Do not defend the shipped rule.
+- Confidence discount: no audit evidence, Confidence capped at 50% in RICE.
+- Must-be first: a broken next-step habit beats a new dashboard, every time.
+
+## Best practices
+- Classify by cause, not owner. Keep leak causes under 20.
+- Verbatim customer words on every red deal. No summaries only.
+- Weekly one page: top 3 leaks, counts, value at risk, decision, owner.
+- Templates buy time, they do not fix causes. Track template use per cause as a leak signal.
+- Privacy: strip names, phones, and account numbers before sharing samples.
+
+## Godfather additions
+- 5 Whys on the top leak before any fix, so you treat cause not symptom.
+- Silence cost: a customer who left without complaining costs more than one who complained.
+- Seller loop: every week each seller nominates one deal habit that burns them. Early warning.
+- Cheapest test first: manual next-step check for one week before building automation.
+- Decision log: every decision, why, measured how, lived or died. See templates/decision-card.md.
+- Red line: any leak cause above 10% of open deals escalates same day to a named owner.
 
 ## Rules that keep the audit honest
 
