@@ -1,0 +1,17 @@
+name: Task
+description: One actionable outcome
+title: "[Task] "
+labels: ["task"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+    validations:
+      required: true
